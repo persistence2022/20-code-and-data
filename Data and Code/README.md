@@ -2,7 +2,7 @@
 
 ## Compact calculations
 
-[Download the compact archive](https://github.com/persistence2022/20-code-and-data/releases/download/jacket-fatigue/Point-selection.zip) and extract it into a new working directory. The commands below start inside its `Data and Code` folder. They use Python 3.12 with NumPy 2.3.5.
+[Download the compact archive](https://github.com/persistence2022/20-code-and-data/releases/download/jacket-fatigue/Fixed-points.zip) and extract it into a new working directory. The first two commands start inside its `Data and Code` folder. They use Python 3.12 with NumPy 2.3.5.
 
 ```text
 python -B Layouts/sections.py
@@ -13,6 +13,11 @@ The first calculation evaluates the four-point layout under cathodic protection 
 
 The compact archive includes the two-brace shell arrays and individual record scores. From its JunctionControls folder, run python -B results.py and python -B all_shares.py .. to recover the stress profiles and compare the two ends across all exposure shares.
 
+To compare the three layouts across the sampled points and evaluate the local stress calculations, run the following commands from the compact Data and Code folder. The first uses NumPy 2.5.5 and SciPy 1.18.1. The second requires NumPy.
+
+    python -B ExposureExtension/grid.py ../exposure
+    python -B StressTransfer/transfer.py --tables-only --out ../stress
+
 ## Full data and programs
 
 [retrieve.py](retrieve.py) uses the Python standard library (3.11 or newer). Keep [assets.json](assets.json) beside the script. Run the following command in the folder containing these two files. Choose short paths and a new output directory. The full download and the extracted data together require approximately 75.4 GB of disk space. Allow extra space for analysis outputs.
@@ -21,9 +26,9 @@ The compact archive includes the two-brace shell arrays and individual record sc
 python -B retrieve.py jacket --cache archives
 ```
 
-The script downloads 128 files from the [data release](https://github.com/persistence2022/20-code-and-data/releases/tag/jacket-fatigue), checks the SHA-256 digests, extracts the ZIP archives and joins the numbered parts of each large measurement file. It checks the resulting 2,836 files against the embedded file list and byte counts. The compact archive is a separate alternative. GitHub's automatic source archive contains the download tools. The simulation and measurement data are release assets.
+The script downloads 131 files from the [data release](https://github.com/persistence2022/20-code-and-data/releases/tag/jacket-fatigue), checks the SHA-256 digests, extracts the ZIP archives and joins the numbered parts of each large measurement file. It checks the resulting 2,864 files against the embedded file list and byte counts. The compact archive is a separate alternative. GitHub's automatic source archive contains the download tools. The simulation and measurement data are release assets.
 
-Restart the command with the same cache after a connection failure. Completed archives are reused after verification. When all 128 files are already in the cache, add `--offline`. To fetch only the compact example, select a different output directory and add `--compact`.
+Restart the command with the same cache after a connection failure. Completed archives are reused after verification. When all 131 files are already in the cache, add `--offline`. To fetch only the compact example, select a different output directory and add `--compact`.
 
 ## Analysis
 
@@ -35,6 +40,8 @@ python -B verify_package.py
 
 The complete package includes the following entry points.
 
+- `ExposureExtension/README.md` describes the grid comparisons, changes in the set of candidate records and continuous angular bounds.
+- `StressTransfer/README.md` covers the stress range example, component profiles and local fixed angles.
 - `Sources.md` and `Licences` identify the reference turbine, jacket, software inputs and the terms for third-party materials.
 - `Holdout/README.md` describes the 11 new seed pairs and two paired aerodynamic substitutions. The corresponding raw fields and responses are in Holdout/streams.
 - JunctionControls and StressScenarios contain the shell comparison, differential factor tests and state frequency calculations.
