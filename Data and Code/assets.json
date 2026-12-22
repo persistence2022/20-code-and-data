@@ -1,0 +1,703 @@
+{
+  "file_count": 2764,
+  "bytes": 37411335588,
+  "source": "https://github.com/persistence2022/20-code-and-data/releases/download/jacket-fatigue/",
+  "archives": [
+    {
+      "file": "Aventa_Taggenberg_01_11_2022.hdf5.part01",
+      "bytes": 450000000,
+      "sha256": "8f459e988958aefef1d7ed579c9c4bf5a13ea1c5c8ac338633be7d1b3fa101da",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_01_11_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_01_11_2022.hdf5.part02",
+      "bytes": 250469859,
+      "sha256": "be4360a4d3e78646e2d57623faeba8066897eb190e351687dd179aa5f9aa3af5",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_01_11_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_03_09_2022.hdf5.part01",
+      "bytes": 450000000,
+      "sha256": "dba451af560e2bb355f87003fe09434ff1c5559414a2fe5415e8a477dd225253",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_03_09_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_03_09_2022.hdf5.part02",
+      "bytes": 435400426,
+      "sha256": "1c03399e5d1898dc0fd99e198de03c9c82145de4377c0ab758c1d84b4e206f98",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_03_09_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_07_05_2022.hdf5.part01",
+      "bytes": 450000000,
+      "sha256": "f331d48a45fe74fab9f31d800d9464170416ace536561adc2a4fd4a12e5ef54b",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_07_05_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_07_05_2022.hdf5.part02",
+      "bytes": 450000000,
+      "sha256": "a5ba087eeb47074a2aae5b2eb1901caca2a6c37e2dc9b7395f485f221cffeef7",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_07_05_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_07_05_2022.hdf5.part03",
+      "bytes": 450000000,
+      "sha256": "dded1dbdd84c1623af868b03613d33aa3f08baf73c11b691a275a6f96178f1a0",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_07_05_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_07_05_2022.hdf5.part04",
+      "bytes": 450000000,
+      "sha256": "e12c75fb7ed9ad130106cc014dc4e8d38e43973cdea5290e9045531b50e856fc",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_07_05_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_07_05_2022.hdf5.part05",
+      "bytes": 147850518,
+      "sha256": "444caf2b65ea22a87f0a34ab35516ebf6c27f9c19857580025ae6cc88a1afe31",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_07_05_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_07_08_2022.hdf5.part01",
+      "bytes": 450000000,
+      "sha256": "90d0062db837c4f1887e21e30c4b7ea946737fcd2b898616fe3c62986db65e02",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_07_08_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_07_08_2022.hdf5.part02",
+      "bytes": 450000000,
+      "sha256": "7caca8d9bee6428c017b41f8427452f06ab6678ee68f4c0aef4c0536aa4390ae",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_07_08_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_07_08_2022.hdf5.part03",
+      "bytes": 154847014,
+      "sha256": "065a4f7bf6ce81c862ab92a3f19eaf878dd8ed3bc40e9cbc64f5ac5872a0b678",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_07_08_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_14_10_2022.hdf5.part01",
+      "bytes": 450000000,
+      "sha256": "2ae96b023bc9ab3659e671f33a04718a6e90c9357304ba1ebdfe34d5cd0e2847",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_14_10_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_14_10_2022.hdf5.part02",
+      "bytes": 450000000,
+      "sha256": "cdd47ea49a9b00ffd69d112dde299eb3f6e6434559b117d67505f07d7dda05f7",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_14_10_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_14_10_2022.hdf5.part03",
+      "bytes": 450000000,
+      "sha256": "27e9f7f821dcf513d5631d768c2f87dc0636c4bcd836b89d7164b6d7b364f43e",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_14_10_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_14_10_2022.hdf5.part04",
+      "bytes": 450000000,
+      "sha256": "23bf2ecd5f0bfec92bd53e063b807c4875e552820185b21f590a66ae9db56d90",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_14_10_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_14_10_2022.hdf5.part05",
+      "bytes": 450000000,
+      "sha256": "26f01b1ecc17dab1cc3a636200763273d3a4ce5bcbd3ed05dc632b408e92dbb8",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_14_10_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_14_10_2022.hdf5.part06",
+      "bytes": 450000000,
+      "sha256": "8ffbdc84f073acbbf70ff98464a2f7a65074f33a45c9a632c694733f60b7566e",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_14_10_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_14_10_2022.hdf5.part07",
+      "bytes": 450000000,
+      "sha256": "f722058e836bfcd6567e2159f99589d9cd10b65e9ccf2ec34908162d4314223d",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_14_10_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_14_10_2022.hdf5.part08",
+      "bytes": 206882064,
+      "sha256": "a339481a84387cf5e15c4a0424ea24dc3f4ce4943393688f4de1359ded7e20b7",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_14_10_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_17_08_2022.hdf5.part01",
+      "bytes": 450000000,
+      "sha256": "ded9db6f8a3fdf8606a4b2e569eb7def631850a6f605bcd58d0b61e29192c794",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_17_08_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_17_08_2022.hdf5.part02",
+      "bytes": 450000000,
+      "sha256": "c5db34f53a696c7febdc8a55432556aec8ed6b9d4449d05297f80be351d1721a",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_17_08_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_17_08_2022.hdf5.part03",
+      "bytes": 339562118,
+      "sha256": "c0085b7c866a833fd58f70b8cbb434513058900fd22121810860d1f73a486f4a",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_17_08_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_20_06_2022.hdf5.part01",
+      "bytes": 450000000,
+      "sha256": "394e30517c12adb12f6e82cf78a7a01d49f36ff641350d391cc0a2a0222fa5f0",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_20_06_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_20_06_2022.hdf5.part02",
+      "bytes": 450000000,
+      "sha256": "b41b68908064ca90335046334b84d30ec34d87cc08900c913a95d99b5d308974",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_20_06_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_20_06_2022.hdf5.part03",
+      "bytes": 450000000,
+      "sha256": "fa2846a719b40366bd5715660a323fd45c0d2a5b1d8a3b7b72c02f4831f6d399",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_20_06_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_20_06_2022.hdf5.part04",
+      "bytes": 450000000,
+      "sha256": "a336b2ea90cd2104dae76b9b81ca0689f3d1bb9ce4fefe487aeca25ae8ab867b",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_20_06_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_20_06_2022.hdf5.part05",
+      "bytes": 450000000,
+      "sha256": "140908f2f83d318de568a9c6706c08a4fb46e2cc2b2ff92fd502119c5b7b5214",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_20_06_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_20_06_2022.hdf5.part06",
+      "bytes": 44481960,
+      "sha256": "7c200727e102529ce5a1354fc72b019e8a812e52261529f9887b4841aebfc4f9",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_20_06_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_24_03_2022.hdf5.part01",
+      "bytes": 450000000,
+      "sha256": "3e81a1b485d102cddb800abbadeebc40cb4ff8ff2b899f54edb9410db3ef2283",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_24_03_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_24_03_2022.hdf5.part02",
+      "bytes": 450000000,
+      "sha256": "361595a92098ee7983578bddfee3614ba19badc2379902b442717cfdafc53ff8",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_24_03_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_24_03_2022.hdf5.part03",
+      "bytes": 450000000,
+      "sha256": "808d9c775ce77b27f470e7f01b5dfe158f7909287af30aec4157a1585aa0e27d",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_24_03_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_24_03_2022.hdf5.part04",
+      "bytes": 450000000,
+      "sha256": "1e34002980fbb09f4446844945fdc75c65fe67e307e11bd2c3a3776e97f88b7f",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_24_03_2022.hdf5"
+    },
+    {
+      "file": "Aventa_Taggenberg_24_03_2022.hdf5.part05",
+      "bytes": 147594406,
+      "sha256": "bdd7cd80fd3a5602e340d3eea515fba33f6950ee91937fbab4de93011f42bb40",
+      "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_24_03_2022.hdf5"
+    },
+    {
+      "file": "Code-and-tables.zip",
+      "bytes": 204447468,
+      "sha256": "e981ccfbd01847018309d0c43c94801a472c7b3465adf4e2bd217e47f587ad1c",
+      "target": ""
+    },
+    {
+      "file": "Data-001.zip",
+      "bytes": 167262601,
+      "sha256": "ccaaf1016434c4efbf3a3972bdd4b4c46f834f11de496c89dfc6ad3707fdcd96",
+      "target": ""
+    },
+    {
+      "file": "Data-002.zip",
+      "bytes": 167228891,
+      "sha256": "59122b6939137ea6e2dce42e6ecc8170d1f8518df47372e96fb9b31b9d918308",
+      "target": ""
+    },
+    {
+      "file": "Data-003.zip",
+      "bytes": 167133936,
+      "sha256": "2f8dc102e8709f2611db31f5579b6957f5559f1d09791e39a8c71e67df04af59",
+      "target": ""
+    },
+    {
+      "file": "Data-004.zip",
+      "bytes": 167686394,
+      "sha256": "861ba95a2bfcfe36beec58e2827bc0a723c7f651cd3f0a07560697bf85ab1a7e",
+      "target": ""
+    },
+    {
+      "file": "Data-005.zip",
+      "bytes": 167782420,
+      "sha256": "ddd3dd4c832fe3077809d0777e074c2c0edfc2d632c677bd64ccd582e3b45eef",
+      "target": ""
+    },
+    {
+      "file": "Data-006.zip",
+      "bytes": 167610394,
+      "sha256": "8e027f30289d22faa3aff15f4a45b9a11d16b702c7f093e3603caee4d9e7eaf9",
+      "target": ""
+    },
+    {
+      "file": "Data-007.zip",
+      "bytes": 167496862,
+      "sha256": "6ccf9af8bf44f254d1d0e9450e23e9c4c4f5099c558b3bacf66117254e236ae7",
+      "target": ""
+    },
+    {
+      "file": "Data-008.zip",
+      "bytes": 167431888,
+      "sha256": "77369e938ff7df25807927f802abe5de1d0cf5e629a0cb7bef5c75c25cb135b5",
+      "target": ""
+    },
+    {
+      "file": "Data-009.zip",
+      "bytes": 167546564,
+      "sha256": "2da0d32ec454bc55271824d9a599448d603e1ef09e5ccd0c75e0c6ba2d46a865",
+      "target": ""
+    },
+    {
+      "file": "Data-010.zip",
+      "bytes": 167575245,
+      "sha256": "c3f0a80b0fdde434b89c79f93bf5335d96e474bae4409694f1d198a3eaea321d",
+      "target": ""
+    },
+    {
+      "file": "Data-011.zip",
+      "bytes": 167541479,
+      "sha256": "1a27470ad14b49ecd4948d65fc71bcb255f3b22f44defd7fd4031b5714a9c371",
+      "target": ""
+    },
+    {
+      "file": "Data-012.zip",
+      "bytes": 167603464,
+      "sha256": "a142c3b46d51097be31123b138f7f46dfb9726ab87c0a92e0b419dff4a5e6f6a",
+      "target": ""
+    },
+    {
+      "file": "Data-013.zip",
+      "bytes": 167693743,
+      "sha256": "798b6b57b5a5f6f23e8844d8ef181766462c407d4f80a58e96cc801c5d5e6481",
+      "target": ""
+    },
+    {
+      "file": "Data-014.zip",
+      "bytes": 167634796,
+      "sha256": "8aefc21060808ba97f105c139b25c50414e5d1424a4b3365eca539d72e660858",
+      "target": ""
+    },
+    {
+      "file": "Data-015.zip",
+      "bytes": 167627504,
+      "sha256": "990217adfc9e9e5ae18216184ec1086d0624be36926f32aef6453e0706160645",
+      "target": ""
+    },
+    {
+      "file": "Data-016.zip",
+      "bytes": 167758952,
+      "sha256": "f0c4a338bb60f2edc29d778e58fbf137d2eacbdb0e64311014003a9d52e2148b",
+      "target": ""
+    },
+    {
+      "file": "Data-017.zip",
+      "bytes": 167711891,
+      "sha256": "9790d3882d8d566695e52c5fff51f9ad2e9f7308fbb3482f513b8433c8689ab4",
+      "target": ""
+    },
+    {
+      "file": "Data-018.zip",
+      "bytes": 167714778,
+      "sha256": "60c736e05409aefdc75e18411a7ec5656c9fb2237b63585ae08520c68feda158",
+      "target": ""
+    },
+    {
+      "file": "Data-019.zip",
+      "bytes": 167803166,
+      "sha256": "cf10df37d1a4ebaf716939c9ca849cb83af86bd559f5c60c960b4742e955578f",
+      "target": ""
+    },
+    {
+      "file": "Data-020.zip",
+      "bytes": 167786541,
+      "sha256": "68c703f36901f40349af578cf666ecf096ecb55798cece23b887bef6e7c17e6f",
+      "target": ""
+    },
+    {
+      "file": "Data-021.zip",
+      "bytes": 167716525,
+      "sha256": "81979ae8fc524245442beded767e7dc7d114bd78743c4d9575fd3fc3450b4b5b",
+      "target": ""
+    },
+    {
+      "file": "Data-022.zip",
+      "bytes": 167763972,
+      "sha256": "b36cc5ea7fe365ba6d940fc992721492638a093973f714a3ec30ba7fb851b0fd",
+      "target": ""
+    },
+    {
+      "file": "Data-023.zip",
+      "bytes": 167749226,
+      "sha256": "93bdc3530ced417c427aadde09ab8cbbf046e6d329f862de9fc8b3e032c44070",
+      "target": ""
+    },
+    {
+      "file": "Data-024.zip",
+      "bytes": 167765989,
+      "sha256": "be4f796e2dfb4ed96a66252f0492b91b85e69f47bb37186d064bfda31857c663",
+      "target": ""
+    },
+    {
+      "file": "Data-025.zip",
+      "bytes": 167829005,
+      "sha256": "a24b140be96eb224aa8724f75f5a9332b0e9b781bdd32ca5818dd1ce970dea7b",
+      "target": ""
+    },
+    {
+      "file": "Data-026.zip",
+      "bytes": 167776912,
+      "sha256": "86d5f855f21a7620986ab6c00618f4b7f334b856c85e32580e991ddda3bcf404",
+      "target": ""
+    },
+    {
+      "file": "Data-027.zip",
+      "bytes": 167834529,
+      "sha256": "8a3c82a2359188dde7b55b6c3d92355a3705dbccb2dd8d98480b0a1bc7422d53",
+      "target": ""
+    },
+    {
+      "file": "Data-028.zip",
+      "bytes": 167760067,
+      "sha256": "d33aa075a5fb5f75262aa1e78747259a3789ea89b25a75b831bd1f1718189080",
+      "target": ""
+    },
+    {
+      "file": "Data-029.zip",
+      "bytes": 167788850,
+      "sha256": "6e9c5c3ac3efa0a0a78b32d52d4b1c112b92c4e805a2b615943b60eb5cf0889f",
+      "target": ""
+    },
+    {
+      "file": "Data-030.zip",
+      "bytes": 167809583,
+      "sha256": "2a15259bc6065f5cfc35420142591b54789d47c7da3b361fddd9aa8769e00d0e",
+      "target": ""
+    },
+    {
+      "file": "Data-031.zip",
+      "bytes": 167734906,
+      "sha256": "c3a7164b80eddcb5ad40046109fbe4ec60317de74971da92da96ff5c9ec77887",
+      "target": ""
+    },
+    {
+      "file": "Data-032.zip",
+      "bytes": 167808892,
+      "sha256": "f1e943ba3aae9c2672cefb549c6fd884327c449c54ef6b79f436937cf4b5ab12",
+      "target": ""
+    },
+    {
+      "file": "Data-033.zip",
+      "bytes": 167787837,
+      "sha256": "7baf59de6fa0fead2abcc35cce59a20365e5b4777f0f2245f39efb087c991214",
+      "target": ""
+    },
+    {
+      "file": "Data-034.zip",
+      "bytes": 167520443,
+      "sha256": "5745eed83d6f3630362b9580feaf9c9f320761de85e0d08fac0f6ecb9e092bc6",
+      "target": ""
+    },
+    {
+      "file": "Data-035.zip",
+      "bytes": 167664206,
+      "sha256": "25ebc0770518a4113330ae5527d7db39f2879fd90cf50057321af736dcf5675c",
+      "target": ""
+    },
+    {
+      "file": "Data-036.zip",
+      "bytes": 167700257,
+      "sha256": "dcadda24dbedebe40545a33cdf0205645a86a2f191142dd4be09f89df135efa2",
+      "target": ""
+    },
+    {
+      "file": "Data-037.zip",
+      "bytes": 167543071,
+      "sha256": "6f37acf8bf2e17cbedc1ee86a3a13b3bc7ed58bac3f11979d63e4c4363bd379f",
+      "target": ""
+    },
+    {
+      "file": "Data-038.zip",
+      "bytes": 167669504,
+      "sha256": "6113c603da413b907bfcec38218820fba80cafe779df00d6932113eb473c1f15",
+      "target": ""
+    },
+    {
+      "file": "Data-039.zip",
+      "bytes": 167716049,
+      "sha256": "6fcf0802b790b7c5c374771ed0663c827518eae01b23df7189f6f238df336b2c",
+      "target": ""
+    },
+    {
+      "file": "Data-040.zip",
+      "bytes": 167591412,
+      "sha256": "633c9b9b3416ca84ebe6ce76cfc0c8fa39d803845bbe15d06542aed53022af72",
+      "target": ""
+    },
+    {
+      "file": "Data-041.zip",
+      "bytes": 167704004,
+      "sha256": "37a44569740a7c6576f56612f77828eeec390d3356dadb7252bec2cb62e8ede3",
+      "target": ""
+    },
+    {
+      "file": "Data-042.zip",
+      "bytes": 167744710,
+      "sha256": "d7193e3d85541f1c8124d1f275ba88c72a50cfb04613f8c83b118eefb90646a0",
+      "target": ""
+    },
+    {
+      "file": "Data-043.zip",
+      "bytes": 167256137,
+      "sha256": "41e80f49bf43d38cdb874ad43637cb10b6e226e869887696716fdf06af2084f2",
+      "target": ""
+    },
+    {
+      "file": "Data-044.zip",
+      "bytes": 167674290,
+      "sha256": "ce266d6b973212af478b24f33b61112488bb5ac330f8e1f716b08a944394a66d",
+      "target": ""
+    },
+    {
+      "file": "Data-045.zip",
+      "bytes": 167486716,
+      "sha256": "123f12e2c49a1d799e5bdc58e80f4f483cb83e9c6d7a6d384c55eadfa01d3c84",
+      "target": ""
+    },
+    {
+      "file": "Data-046.zip",
+      "bytes": 167566254,
+      "sha256": "dd77866bad82d0562d5bb701c65d74c41a5cf440db051228772277535613c9a1",
+      "target": ""
+    },
+    {
+      "file": "Data-047.zip",
+      "bytes": 167690035,
+      "sha256": "d66679dc4180176e434c742bbe5377f033a35a0bc7ce1e0643fff81249997cff",
+      "target": ""
+    },
+    {
+      "file": "Data-048.zip",
+      "bytes": 167753871,
+      "sha256": "2e7f853267c8ad9151960d44f2a23470bc3111f4369bf26afaeedc0ba5197bff",
+      "target": ""
+    },
+    {
+      "file": "Data-049.zip",
+      "bytes": 167795003,
+      "sha256": "6eadffeec8609fe1b23c67acfd547479c9b859803889eb9c9bd464dc2fde3ba9",
+      "target": ""
+    },
+    {
+      "file": "Data-050.zip",
+      "bytes": 167754587,
+      "sha256": "da2eff380d2134e5d718ae04b2b579693c9502ee45fa42dbbe859d7a126a37b0",
+      "target": ""
+    },
+    {
+      "file": "Data-051.zip",
+      "bytes": 167816307,
+      "sha256": "6b15bc195e31077520470c973a92e2526c6221424fa8e885a1198fe336e97e4c",
+      "target": ""
+    },
+    {
+      "file": "Data-052.zip",
+      "bytes": 167743377,
+      "sha256": "e3483b4c948518a800b597289b668214d637ec634bc20e6f7661d7d9dda6b0d0",
+      "target": ""
+    },
+    {
+      "file": "Data-053.zip",
+      "bytes": 167709037,
+      "sha256": "66c449c06fa63190f9a960f71a9978721b069f09b4d06a76f3d40b6db242d787",
+      "target": ""
+    },
+    {
+      "file": "Data-054.zip",
+      "bytes": 167579867,
+      "sha256": "53bd1e9a2c1fa9f0ad5c7fe084a108c0748e91dd5737959227f5023e6835d7a4",
+      "target": ""
+    },
+    {
+      "file": "Data-055.zip",
+      "bytes": 167703944,
+      "sha256": "05242473e9c4ee6488c616ce94156e7cee32a38099c22c4ad6a38c9c94ab5b59",
+      "target": ""
+    },
+    {
+      "file": "Data-056.zip",
+      "bytes": 264119025,
+      "sha256": "f54b3347a7c2eb3533c2e5a0fd7abb519763429df4b0a4544ac339f41531e4a8",
+      "target": ""
+    },
+    {
+      "file": "Data-057.zip",
+      "bytes": 359732444,
+      "sha256": "a75d5d5e916d4bc89dbd1a3c89a8e6faf1e0caa78efaf30eb2658e2ca2033ada",
+      "target": ""
+    },
+    {
+      "file": "Data-058.zip",
+      "bytes": 333293228,
+      "sha256": "3735d9eb123157851ab82987766d8e19581e74978f64b1df0c721388717635f7",
+      "target": ""
+    },
+    {
+      "file": "Data-059.zip",
+      "bytes": 388822171,
+      "sha256": "f7a4e2a66c1337c1b529ff31bcff5c8891bd01ef3f55980efe43a1567ea1fc38",
+      "target": ""
+    },
+    {
+      "file": "Data-060.zip",
+      "bytes": 218208364,
+      "sha256": "d21e8ebd7934d2d8d371ad35023de2b4e388cf30d8b60c1676a605f9142f9812",
+      "target": ""
+    },
+    {
+      "file": "Data-061.zip",
+      "bytes": 240254418,
+      "sha256": "43a384827315a0d1b142d313cbbbaa01882b980f9d44b908fd4e87ccce0a17bc",
+      "target": ""
+    },
+    {
+      "file": "Data-062.zip",
+      "bytes": 70059782,
+      "sha256": "1c70f360d12d52add39d65002ec3b1485d4d72cc2ab08baa095fa850e3473a2f",
+      "target": ""
+    },
+    {
+      "file": "Data-063.zip",
+      "bytes": 224602434,
+      "sha256": "7d8509e9341b1433e35fd2d0dbe0fafdec335e73373b9004ce53c04853f6f41b",
+      "target": ""
+    },
+    {
+      "file": "Data-064.zip",
+      "bytes": 277372648,
+      "sha256": "7eca74096799f0a33811bb4ab8b2918dd13fe3c35afdd4a43a6734789cf92beb",
+      "target": ""
+    },
+    {
+      "file": "Data-065.zip",
+      "bytes": 447675857,
+      "sha256": "730759a6acd3f8efbdaac316a1eb18e6b2a20d7d4c914bd4af1795cc63a7e7e4",
+      "target": ""
+    },
+    {
+      "file": "Data-066.zip",
+      "bytes": 447595956,
+      "sha256": "371ffa209bfc2d227327b8c6070921064b833a100a701cdf08633eefff9e26c2",
+      "target": ""
+    },
+    {
+      "file": "Data-067.zip",
+      "bytes": 447189295,
+      "sha256": "38aebb24f90bc6867cbe8963f7d3fa775ea1809a16cb19432cac1b6b90d5b9a6",
+      "target": ""
+    },
+    {
+      "file": "Data-068.zip",
+      "bytes": 447230155,
+      "sha256": "18d06e19969789c0755177f19147a0b0ff9337d06939dc6ae576d5397f854cf4",
+      "target": ""
+    },
+    {
+      "file": "Data-069.zip",
+      "bytes": 446906560,
+      "sha256": "e4f4e8381976944f09c4d759638c124b4d7e4c878afbdf8fd07fc72015de312a",
+      "target": ""
+    },
+    {
+      "file": "Data-070.zip",
+      "bytes": 447084560,
+      "sha256": "8c85de0553b2b75abfeccded493e24fc84dff2685ed87ac54e6e52011b44ebc4",
+      "target": ""
+    },
+    {
+      "file": "Data-071.zip",
+      "bytes": 322597174,
+      "sha256": "0c16f8aeec9056cbb100294f671ccb5157462a0eea646907c14090b34b73159d",
+      "target": ""
+    },
+    {
+      "file": "Data-072.zip",
+      "bytes": 151999392,
+      "sha256": "f57a6bc1f3439696f6d04a68a7e4771e989f5367404e74098f5022c4fc97c1d2",
+      "target": ""
+    },
+    {
+      "file": "Data-073.zip",
+      "bytes": 51350089,
+      "sha256": "e8c6b081452d40c1179073de1cca42c818097fb21c8752039a60c36b5d2cc6e2",
+      "target": ""
+    },
+    {
+      "file": "Inputs-01.zip",
+      "bytes": 63744156,
+      "sha256": "5a03f13f2b853cdc70313d844d81628ff3e8913985588515e79343bcfdabbaac",
+      "target": ""
+    },
+    {
+      "file": "Inputs-02.zip",
+      "bytes": 192863770,
+      "sha256": "de62ee9550b61e185984d6c782bc230981a978506add259c2c303ed3e8ea6b32",
+      "target": ""
+    },
+    {
+      "file": "Inputs-03.zip",
+      "bytes": 210688018,
+      "sha256": "58b885e9730574e2690111e349406f348420ff822163eb0b79e235cb9e91209d",
+      "target": ""
+    },
+    {
+      "file": "Inputs-04.zip",
+      "bytes": 134926542,
+      "sha256": "4f0412585d720fa4c804a26353b9d7b1003e7eabb964efb4d46c97f4210461cb",
+      "target": ""
+    },
+    {
+      "file": "Inputs-05.zip",
+      "bytes": 144248079,
+      "sha256": "07c63a4ece27b707b402b77103ee5df454aec4d8a95b90db003acf8084ca20dd",
+      "target": ""
+    },
+    {
+      "file": "Inputs-06.zip",
+      "bytes": 149737853,
+      "sha256": "57f11e8a50f71a29c78bd5124176bfb1685cd1e008f40163d33f8de8ce6f8d8e",
+      "target": ""
+    },
+    {
+      "file": "Inputs-07.zip",
+      "bytes": 37507744,
+      "sha256": "0604c1be6bd8dca323a0b73a1b97961c263e9c29c80e93b95b555aec88d5e0ce",
+      "target": ""
+    }
+  ],
+  "compact": {
+    "file": "Supplementary_Code.zip",
+    "bytes": 41835204,
+    "sha256": "30dfb336776eecd22225b92161d663c01c95c18732f98fb122dd92671711ad4f",
+    "target": ""
+  }
+}
