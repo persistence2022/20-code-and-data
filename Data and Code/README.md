@@ -2,7 +2,7 @@
 
 ## Compact calculations
 
-[Download the compact archive](https://github.com/persistence2022/20-code-and-data/releases/download/jacket-fatigue/Supplementary_Code.zip) and extract it into a new working directory. The commands below start inside its `Data and Code` folder. They use Python 3.12 with NumPy 2.3.5.
+[Download the compact archive](https://github.com/persistence2022/20-code-and-data/releases/download/jacket-fatigue/Point-selection.zip) and extract it into a new working directory. The commands below start inside its `Data and Code` folder. They use Python 3.12 with NumPy 2.3.5.
 
 ```text
 python -B Layouts/sections.py
@@ -11,17 +11,19 @@ python -B Layouts/transition.py
 
 The first calculation evaluates the four-point layout under cathodic protection and the added point on M59. The second evaluates the endpoint comparisons in Section S17.5. The three rows of annual surpluses refer to air, cathodic protection and free corrosion. The input record order follows increasing wind speed with realizations 7, 8 and 9 at each speed.
 
+The compact archive includes the two-brace shell arrays and individual record scores. From its JunctionControls folder, run python -B results.py and python -B all_shares.py .. to recover the stress profiles and compare the two ends across all exposure shares.
+
 ## Full data and programs
 
-[retrieve.py](retrieve.py) uses the Python standard library (3.11 or newer). Keep [assets.json](assets.json) beside the script. Run the following command in the folder containing these two files. Choose short paths and a new output directory. The full download and the extracted data together require approximately 67 GB of disk space. Allow extra space for analysis outputs.
+[retrieve.py](retrieve.py) uses the Python standard library (3.11 or newer). Keep [assets.json](assets.json) beside the script. Run the following command in the folder containing these two files. Choose short paths and a new output directory. The full download and the extracted data together require approximately 75.4 GB of disk space. Allow extra space for analysis outputs.
 
 ```text
 python -B retrieve.py jacket --cache archives
 ```
 
-The script downloads 115 files from the [data release](https://github.com/persistence2022/20-code-and-data/releases/tag/jacket-fatigue), checks the SHA-256 digests, extracts the ZIP archives and joins the numbered parts of each large measurement file. It checks the resulting 2,764 files against the embedded file list and byte counts. The compact archive is a separate alternative. GitHub's automatic source archive contains the download tools. The simulation and measurement data are release assets.
+The script downloads 128 files from the [data release](https://github.com/persistence2022/20-code-and-data/releases/tag/jacket-fatigue), checks the SHA-256 digests, extracts the ZIP archives and joins the numbered parts of each large measurement file. It checks the resulting 2,836 files against the embedded file list and byte counts. The compact archive is a separate alternative. GitHub's automatic source archive contains the download tools. The simulation and measurement data are release assets.
 
-Restart the command with the same cache after a connection failure. Completed archives are reused after verification. When all 115 files are already in the cache, add `--offline`. To fetch only the compact example, select a different output directory and add `--compact`.
+Restart the command with the same cache after a connection failure. Completed archives are reused after verification. When all 128 files are already in the cache, add `--offline`. To fetch only the compact example, select a different output directory and add `--compact`.
 
 ## Analysis
 
@@ -34,6 +36,8 @@ python -B verify_package.py
 The complete package includes the following entry points.
 
 - `Sources.md` and `Licences` identify the reference turbine, jacket, software inputs and the terms for third-party materials.
+- `Holdout/README.md` describes the 11 new seed pairs and two paired aerodynamic substitutions. The corresponding raw fields and responses are in Holdout/streams.
+- JunctionControls and StressScenarios contain the shell comparison, differential factor tests and state frequency calculations.
 - `Simulation/README.md` describes the operating cases, seeds and full wind fields. `Analysis/inputs/response` contains the complete response streams.
 - `Finite elements/README.md` describes the shell models and specimen calculations.
 - `Supplement/README.md` and `Supplement/Evidence.csv` connect the supplementary tables and panels to their numerical sources.

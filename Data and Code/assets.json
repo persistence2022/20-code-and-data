@@ -1,6 +1,6 @@
 {
-  "file_count": 2764,
-  "bytes": 37411335588,
+  "file_count": 2836,
+  "bytes": 41970783922,
   "source": "https://github.com/persistence2022/20-code-and-data/releases/download/jacket-fatigue/",
   "archives": [
     {
@@ -206,12 +206,6 @@
       "bytes": 147594406,
       "sha256": "bdd7cd80fd3a5602e340d3eea515fba33f6950ee91937fbab4de93011f42bb40",
       "target": "Data and Code/Raw/aventa_normal_operation_for_system_identification/Aventa_Taggenberg_24_03_2022.hdf5"
-    },
-    {
-      "file": "Code-and-tables.zip",
-      "bytes": 204447468,
-      "sha256": "e981ccfbd01847018309d0c43c94801a472c7b3465adf4e2bd217e47f587ad1c",
-      "target": ""
     },
     {
       "file": "Data-001.zip",
@@ -692,12 +686,96 @@
       "bytes": 37507744,
       "sha256": "0604c1be6bd8dca323a0b73a1b97961c263e9c29c80e93b95b555aec88d5e0ce",
       "target": ""
+    },
+    {
+      "file": "Wind-response-F05_R07.zip",
+      "bytes": 161598105,
+      "sha256": "ce6e12d89dabbfc4bcf8874e8ad2ac78ae522292879fea5f0a2b1cce749dcefa",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-F10_R09.zip",
+      "bytes": 162167189,
+      "sha256": "6a77ebba3000da212666664338b43acee1295c2c82a4a87a70bc4dcabb501cbc",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H01.zip",
+      "bytes": 250887421,
+      "sha256": "fb4aaa592ea73a7ef814caf09c965202b0cf1cdc20af602e3a012a393b8970c6",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H02.zip",
+      "bytes": 251352962,
+      "sha256": "e7ed37a10b945cb6a4c82a8c46418095e51297ad8df85198044712925ec99ac8",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H03.zip",
+      "bytes": 250817661,
+      "sha256": "60e294ada68c247e27779278f4208fb5fc005502721ffe31ffe18153d74f6ab1",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H04.zip",
+      "bytes": 250785590,
+      "sha256": "7ee50afcebd41426679186a73bb7c5de05c76a91db1b25d93ecb79d6f33b11e8",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H05.zip",
+      "bytes": 251125494,
+      "sha256": "e2a857368efdeee4331ba12b7939589938601835558a944da7a47d779dc7bfa8",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H06.zip",
+      "bytes": 251497398,
+      "sha256": "e43385984a082d6d8ed2417c42978561bcf09d70748c1db3796867ee6cdd85b5",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H07.zip",
+      "bytes": 251344431,
+      "sha256": "59b9d7717eee37a82a86e3c4160cddb8691bfddf7278fef010aff91dd80555d6",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H08.zip",
+      "bytes": 251490107,
+      "sha256": "efe1e5777ca6f2bcc53f08e6b4e4fe653c63864398f1fdc0b8ba9ae645435599",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H09.zip",
+      "bytes": 251328619,
+      "sha256": "3aeab7b0ba4854358020c5d1e412febed23deddfa38e7dbc413d7d453dab33c6",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H10.zip",
+      "bytes": 251604407,
+      "sha256": "b45f5263bd007a181e8a6478b42331af97b736529991c01104d59aa3e37bb844",
+      "target": ""
+    },
+    {
+      "file": "Wind-response-H11.zip",
+      "bytes": 251579625,
+      "sha256": "af8f0d2a2c1134a16d1af12fbf17098109cf721d1bdde5da3a44685d963c426f",
+      "target": ""
+    },
+    {
+      "file": "Fatigue-analysis.zip",
+      "bytes": 1146131097,
+      "sha256": "237e09bf709ff8fbde651dadfb2f31f49c957bac38147924edc860871ccd2bb6",
+      "target": ""
     }
   ],
   "compact": {
-    "file": "Supplementary_Code.zip",
-    "bytes": 41835204,
-    "sha256": "30dfb336776eecd22225b92161d663c01c95c18732f98fb122dd92671711ad4f",
+    "file": "Point-selection.zip",
+    "bytes": 47127098,
+    "sha256": "96963a460d4eafde9cb31a82cfbc4c44208856599eafb09992a0edc53b80746b",
     "target": ""
   }
 }
