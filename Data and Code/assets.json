@@ -1,6 +1,6 @@
 {
-  "file_count": 2864,
-  "bytes": 41971411751,
+  "file_count": 3024,
+  "bytes": 42421164463,
   "source": "https://github.com/persistence2022/20-code-and-data/releases/download/jacket-fatigue/",
   "archives": [
     {
@@ -784,16 +784,34 @@
       "target": ""
     },
     {
-      "file": "Jacket-methods.zip",
-      "bytes": 5320014,
-      "sha256": "e39f38fc10356a085d5892ee83d31a515a719afc43427d22013b6ee26ce4cbfe",
+      "file": "Jacket-screening.zip",
+      "bytes": 53610096,
+      "sha256": "6075e5b1eec1a471e033fe543fab5ce4ae4df5e70bcec5cb7ccb557d7b5d767a",
+      "target": ""
+    },
+    {
+      "file": "Joint-upper-leg.zip",
+      "bytes": 106179458,
+      "sha256": "eb6a84f50ce9827c8999cbb521d22914df3ad7449f829f82296df2fc765fe98b",
+      "target": ""
+    },
+    {
+      "file": "Joint-lower-leg.zip",
+      "bytes": 105291731,
+      "sha256": "45028f52be5fcb31e59415c021fb1dca52795e650f4f140717c3853bdd1e5e58",
+      "target": ""
+    },
+    {
+      "file": "Joint-shell.zip",
+      "bytes": 19596026,
+      "sha256": "31846f40a9adbdb26ccc105151123b8e7a53b672b79c08d38d6bf94523e11f6c",
       "target": ""
     }
   ],
   "compact": {
-    "file": "Fixed-points.zip",
-    "bytes": 61454364,
-    "sha256": "eb965b5a945bedd92622ce5cc7c89d2821c9849b9790c1920c7149d27790ed4e",
+    "file": "Jacket-fatigue-example.zip",
+    "bytes": 94345777,
+    "sha256": "3869f25af21326fe79537ad942124b86867b19d6c0cf5bd64f4f84c6ebee7eb8",
     "target": ""
   }
 }
